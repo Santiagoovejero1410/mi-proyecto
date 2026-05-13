@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Reserva - DriveNow</title>
+
+    <link
+        rel="icon"
+        href="img/logo.png"
+    >
+
+    <link
+        rel="stylesheet"
+        href="styles.css"
+    >
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo-container">
+
+            <img
+                src="img/logo.png"
+                alt="Logo DriveNow"
+                class="logo"
+            >
+
+            <h1>DriveNow</h1>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li>
+                    <a href="index.html">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#vehiculos">
+                        Vehículos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#nosotros">
+                        Nosotros
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="form-section">
+
+            <h2>
+                Reserva tu Vehículo
+            </h2>
+
+            <form>
+
+                <fieldset>
+
+                    <legend>
+                        Información Personal
+                    </legend>
+
+                    <label for="nombre">
+                        Nombre y Apellido
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Ingresá tu nombre"
+                        required
+                    >
+
+                    <label for="correo">
+                        Correo Electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="correo@gmail.com"
+                        required
+                    >
+
+                    <label for="telefono">
+                        Número de Teléfono
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        placeholder="3364000000"
+                        required
+                    >
+
+                    <label for="dni">
+                        DNI o Pasaporte
+                    </label>
+
+                    <input
+                        type="text"
+                        id="dni"
+                        name="dni"
+                        placeholder="12345678"
+                        required
+                    >
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>
+                        Información de la Reserva
+                    </legend>
+
+                    <label for="vehiculo">
+                        Tipo de Vehículo
+                    </label>
+
+                    <select
+                        id="vehiculo"
+                        name="vehiculo"
+                        required
+                    >
+
+                        <option value="">
+                            Seleccionar
+                        </option>
+
+                        <option value="auto">
+                            Auto
+                        </option>
+
+                        <option value="camioneta">
+                            Camioneta
+                        </option>
+
+                        <option value="moto">
+                            Moto
+                        </option>
+
+                    </select>
+
+                    <label for="modelo">
+                        Modelo
+                    </label>
+
+                    <select
+                        id="modelo"
+                        name="modelo"
+                        required
+                    >
+
+                        <option value="">
+                            Seleccionar
+                        </option>
+
+                        <option value="bmw">
+                            BMW Serie 3
+                        </option>
+
+                        <option value="hilux">
+                            Toyota Hilux
+                        </option>
+
+                        <option value="yamaha">
+                            Yamaha MT-07
+                        </option>
+
+                    </select>
+
+                    <label for="retiro">
+                        Fecha de Retiro
+                    </label>
+
+                    <input
+                        type="date"
+                        id="retiro"
+                        name="retiro"
+                        required
+                    >
+
+                    <label for="devolucion">
+                        Fecha de Devolución
+                    </label>
+
+                    <input
+                        type="date"
+                        id="devolucion"
+                        name="devolucion"
+                        required
+                    >
+
+                    <label for="hora">
+                        Hora de Retiro
+                    </label>
+
+                    <input
+                        type="time"
+                        id="hora"
+                        name="hora"
+                        required
+                    >
+
+                    <label for="sucursal">
+                        Sucursal de Retiro
+                    </label>
+
+                    <select
+                        id="sucursal"
+                        name="sucursal"
+                        required
+                    >
+
+                        <option value="">
+                            Seleccionar
+                        </option>
+
+                        <option value="san-nicolas">
+                            San Nicolás
+                        </option>
+
+                        <option value="rosario">
+                            Rosario
+                        </option>
+
+                        <option value="buenos-aires">
+                            Buenos Aires
+                        </option>
+
+                    </select>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>
+                        Método de Pago
+                    </legend>
+
+                    <label>
+
+                        <input
+                            type="radio"
+                            name="pago"
+                            required
+                        >
+
+                        Tarjeta de Crédito
+
+                    </label>
+
+                    <label>
+
+                        <input
+                            type="radio"
+                            name="pago"
+                        >
+
+                        Tarjeta de Débito
+
+                    </label>
+
+                    <label>
+
+                        <input
+                            type="radio"
+                            name="pago"
+                        >
+
+                        Efectivo
+
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>
+                        Opciones Adicionales
+                    </legend>
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        GPS Incluido
+
+                    </label>
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Silla para Niños
+
+                    </label>
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Seguro Premium
+
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>
+                        Comentarios
+                    </legend>
+
+                    <textarea
+                        placeholder="Escriba observaciones adicionales"
+                    ></textarea>
+
+                </fieldset>
+
+                <div class="form-buttons">
+
+                    <button type="submit">
+                        Enviar Reserva
+                    </button>
+
+                    <button type="reset">
+                        Limpiar Formulario
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © 2026 DriveNow - Todos los derechos reservados
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
